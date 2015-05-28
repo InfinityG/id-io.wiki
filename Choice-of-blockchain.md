@@ -10,7 +10,8 @@ The choice of which blockchain to use as the underlying identity store, was base
 - What are the energy/environmental costs of such a mechanism?
 - What are the monetary costs of such a mechanism?
 - How mature is the network?
-  - What is the level of trust?
+  - What is the level of trust in the broader community?
+  - What is the level of acceptance by regulatory bodies?
 - What is the support structure of the network?
 - How easy is it to set up the supporting infrastucture?
 - What is the underlying security model of the network?
