@@ -14,8 +14,10 @@ The choice of which blockchain to use as the underlying identity store, was base
 - What is the support structure of the network?
 - How easy is it to set up the supporting infrastucture?
 - What is the underlying security model of the network?
+- How robust is the network?
 
 ### Specific topics:
 - What information can be embedded in transaction records?
+  - What can be held in a transaction record and what must be managed by an external gateway/system?
 - How easy is it to trace specific records/transactions?
 - How secure is the information contained in these records?
